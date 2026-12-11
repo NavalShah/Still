@@ -5,7 +5,7 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>$(DEVELOPMENT_LANGUAGE)</string>
     <key>CFBundleDisplayName</key>
-    <string>Stillwork</string>
+    <string>Still</string>
     <key>CFBundleExecutable</key>
     <string>$(EXECUTABLE_NAME)</string>
     <key>CFBundleIdentifier</key>
@@ -13,7 +13,7 @@
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>Stillwork</string>
+    <string>Still</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
@@ -23,7 +23,7 @@
     <key>LSRequiresIPhoneOS</key>
     <true/>
     <key>NSCameraUsageDescription</key>
-    <string>Stillwork takes a photo every few seconds during camera-enabled focus sessions to make a timelapse.</string>
+    <string>Still takes a photo every few seconds during camera-enabled focus sessions to make a timelapse.</string>
     <key>NSPhotoLibraryAddUsageDescription</key>
     <string>Save a copy of your timelapse to Photos when you choose Save to Photos.</string>
     <key>UIApplicationSceneManifest</key>

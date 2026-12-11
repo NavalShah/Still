@@ -155,7 +155,7 @@ class _Brand extends StatelessWidget {
       const SizedBox(width: 9),
       Flexible(
         child: Text(
-          'Stillwork',
+          'Still',
           style: TextStyle(
             color: dark ? _light : _ink,
             fontSize: 19,

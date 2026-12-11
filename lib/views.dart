@@ -385,7 +385,7 @@ class _StillworkViewsState extends State<StillworkViews> {
       builder: (context) => AlertDialog(
         title: const Text('Delete this session?'),
         content: const Text(
-          'Its focus time and any private timelapse will be removed from Stillwork.',
+          'Its focus time and any private timelapse will be removed from Still.',
         ),
         actions: [
           TextButton(

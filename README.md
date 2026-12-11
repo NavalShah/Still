@@ -1,6 +1,6 @@
-# Stillwork
+# Still
 
-Stillwork pairs an offline focus timer with a private portrait timelapse. Open either camera to frame a shot, or choose **Timer only**. The app saves focus time locally and makes a copy of the clip only when you use a system save or share action.
+Still pairs an offline focus timer with a private portrait timelapse. Open either camera to frame a shot, or choose **Timer only**. The app saves focus time locally and makes a copy of the clip only when you use a system save or share action.
 
 ## Toolchain
 

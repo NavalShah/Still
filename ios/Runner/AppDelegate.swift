@@ -251,7 +251,7 @@ private enum MediaFailure: LocalizedError {
         case .invalidInput: return "A source frame or video could not be opened."
         case .writeFailed: return "The video could not be written."
         case .timeout: return "The video encoder stopped responding."
-        case .photosDenied: return "Allow Stillwork to add photos in Settings to save this video."
+        case .photosDenied: return "Allow Still to add photos in Settings to save this video."
         }
     }
 }

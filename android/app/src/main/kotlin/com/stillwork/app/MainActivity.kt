@@ -94,9 +94,9 @@ class MainActivity : FlutterActivity() {
 
     private fun saveVideo(file: File) {
         val values = ContentValues().apply {
-            put(MediaStore.Video.Media.DISPLAY_NAME, "Stillwork-${file.parentFile?.name}.mp4")
+            put(MediaStore.Video.Media.DISPLAY_NAME, "Still-${file.parentFile?.name}.mp4")
             put(MediaStore.Video.Media.MIME_TYPE, "video/mp4")
-            put(MediaStore.Video.Media.RELATIVE_PATH, "${Environment.DIRECTORY_MOVIES}/Stillwork")
+            put(MediaStore.Video.Media.RELATIVE_PATH, "${Environment.DIRECTORY_MOVIES}/Still")
             put(MediaStore.Video.Media.IS_PENDING, 1)
         }
         val uri = checkNotNull(contentResolver.insert(MediaStore.Video.Media.EXTERNAL_CONTENT_URI, values))
@@ -118,7 +118,7 @@ class MainActivity : FlutterActivity() {
         val send = Intent(Intent.ACTION_SEND).apply {
             type = "video/mp4"
             putExtra(Intent.EXTRA_STREAM, uri)
-            clipData = ClipData.newUri(contentResolver, "Stillwork timelapse", uri)
+            clipData = ClipData.newUri(contentResolver, "Still timelapse", uri)
             addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         }
         startActivity(Intent.createChooser(send, "Share timelapse"))

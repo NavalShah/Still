@@ -55,7 +55,7 @@ class _StillworkState extends State<Stillwork> {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-    title: 'Stillwork',
+    title: 'Still',
     theme: stillworkTheme(),
     debugShowCheckedModeBanner: false,
     home: FutureBuilder(
@@ -71,9 +71,7 @@ class _StillworkState extends State<Stillwork> {
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        const Text(
-                          'Stillwork could not open its local storage.',
-                        ),
+                        const Text('Still could not open its local storage.'),
                         const SizedBox(height: 16),
                         FilledButton(
                           onPressed: () => setState(() => _loading = _open()),

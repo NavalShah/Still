@@ -7,7 +7,7 @@
         android:allowBackup="false"
         android:dataExtractionRules="@xml/data_extraction"
         android:icon="@drawable/stillwork_icon"
-        android:label="Stillwork"
+        android:label="Still"
         android:name="${applicationName}">
         <activity
             android:name=".MainActivity"
