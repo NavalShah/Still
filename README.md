@@ -8,11 +8,16 @@ Install **Flutter 3.50.x stable** (Dart 3.14.x). The app supports Android 10+ an
 
 ### Android
 
-Install Android Studio's SDK Command-line Tools, put `sdkmanager` and `adb` on your PATH, and enable USB debugging on the phone. Run these commands from the repository root. Replace the bracketed values with your JDK location and the ID printed by `flutter devices`.
+Install the Android CLI with `winget install --id Google.AndroidCLI`, then open a new PowerShell window. You can also install the same SDK packages through Android Studio's SDK Manager. Include Command-line Tools because Flutter uses them to check SDK licenses. [Android CLI installation](https://developer.android.com/tools/agents/android-cli/download) · [Android SDK package commands](https://developer.android.com/tools/agents/android-cli/commands/sdk_install) · [Flutter Android setup](https://docs.flutter.dev/platform-integration/android/setup)
 
-```sh
+Run these commands from the repository root. Replace the bracketed values with your JDK location and the ID printed by `flutter devices`. Enable USB debugging on the phone before running the app on it.
+
+```powershell
+$stillAndroidSdk = Join-Path $env:LOCALAPPDATA "Android\Sdk"
+New-Item -ItemType Directory -Force -Path $stillAndroidSdk | Out-Null
+android "--sdk=$stillAndroidSdk" sdk install platform-tools platforms/android-36 build-tools/36.0.0 ndk/28.2.13676358 cmdline-tools/latest
+flutter config --android-sdk "$stillAndroidSdk"
 flutter config --jdk-dir "<JDK_17_DIR>"
-sdkmanager "platform-tools" "platforms;android-36" "build-tools;36.0.0" "ndk;28.2.13676358"
 flutter doctor --android-licenses
 flutter precache --android
 flutter doctor -v
